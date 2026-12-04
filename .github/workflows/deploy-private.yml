@@ -1,5 +1,5 @@
 ---
-name: Production Deployment For Private Repo
+name: Production Deployment
 on:
   push:
     branches:
