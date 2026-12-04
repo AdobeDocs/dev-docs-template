@@ -1,5 +1,5 @@
 ---
-name: Build Auto-Generated Files For Private Repo
+name: Build Auto-Generated Files
 on:
   workflow_dispatch:
 
